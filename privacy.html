@@ -12,13 +12,13 @@
 </head>
 <body>
 <h1>SaySave Privacy Policy</h1>
-<p class="muted">App: SaySave Doc/Image Scanner (Android app <code>app.saysave.scanner</code> and the web version at codywang1-boop.github.io/saysave)<br>Last updated: November 16, 2026</p>
+<p class="muted">App: SaySave Doc/Image Scanner (Android app <code>app.saysave.scanner</code> and the web version at codywang1-boop.github.io/saysave)<br>Last updated: December 14, 2026</p>
 
 <p>SaySave helps you scan documents and save files into folders in your own Google Drive. We built it so your documents stay between your phone and your Google Drive. SaySave has <b>no server</b> of its own and does not collect, sell, or share your personal data.</p>
 
 <h2>What SaySave accesses and why</h2>
 <ul>
-  <li><b>Your Google Drive (with your permission).</b> When you tap Allow, Google gives SaySave permission to see your Drive folder names and file names, upload files, create folders, and move files. SaySave uses this only to: suggest the right folder for a file, save the file there, create a folder when you approve it, and (only if you use the optional Organize feature) move files you review and approve. SaySave never deletes files, never changes sharing settings, and never reads the contents of files already in your Drive.</li>
+  <li><b>Your Google Drive (with your permission).</b> When you tap Allow, Google gives SaySave permission to see your Drive folder names and file names, upload files, create folders, and move files. SaySave uses this only to: suggest the right folder for a file, save the file there, create a folder when you approve it or have set one up in your own keyword rules, and (only if you use the optional Organize feature) move files you review and approve. SaySave never permanently deletes files. If you tap Undo, it moves the file it just saved, and any empty folders it created, to your Google Drive trash. It never changes sharing settings, and never reads the contents of files already in your Drive.</li>
   <li><b>Files you choose, share, or scan.</b> The file is sent directly from your phone to your Google Drive. To pick a folder and a name, SaySave reads the file name and, for scans or unclear names, the text on the first pages. This reading happens on your device.</li>
   <li><b>Camera.</b> Used only when you tap Scan or take a photo or video to save. Scanning uses Google's on-device document scanner.</li>
   <li><b>Microphone.</b> Used only while the microphone button is active, to understand voice commands such as "Save to my Google Drive". Speech is converted to text by your phone's speech recognition service (for most Android phones, Google's).</li>
@@ -26,13 +26,14 @@
 
 <h2>What is stored</h2>
 <ul>
-  <li>On your device only: your settings, voice commands, folder shortcuts, learned folder rules, a short list of recent saves (for Undo), and your Google account email (so you don't have to pick it each time).</li>
+  <li>On your device only: your settings, voice commands, folder shortcuts, learned folder rules, a short list of recent saves (for Undo), your Google account name and email (so you don't have to pick the account each time), and a Google access token that expires after about an hour.</li>
   <li>In your Google Drive: the files and folders you choose to save there.</li>
   <li>SaySave does not store your files or data on any other server. There are no ads and no analytics.</li>
+  <li><b>In your Google Drive's hidden app-data area:</b> one small record with the date your free trial started and the last time it was checked, so reinstalling the app doesn't restart the trial. Only SaySave can read it, and it contains no documents. You can delete it in Google Drive &rarr; Settings &rarr; Manage apps &rarr; SaySave &rarr; Delete hidden app data.</li>
 </ul>
 
 <h2>Third parties</h2>
-<p>SaySave talks only to Google services needed for the features above: Google Drive API (saving files), Google sign-in, Google's on-device document scanner, and your phone's speech recognition. To read text on scanned pages, the app may download an open-source text-recognition library (Tesseract.js) from the jsDelivr content network the first time; your images are processed on your device and are not uploaded to it.</p>
+<p>SaySave uses these Google services for the features above: Google Drive API (saving files), Google sign-in, Google's on-device document scanner, and your phone's speech recognition. To read text on scanned pages, the app may download an open-source text-recognition library (Tesseract.js) from the jsDelivr content network the first time, and to read text in PDFs it may download an open-source PDF reader (PDF.js) from the cdnjs content network; your images and PDFs are processed on your device and are not uploaded to either one.</p>
 
 <h2>Google API Services User Data Policy</h2>
 <p>SaySave's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data from your Google Drive is used only to provide the features you see in the app, is never transferred to others, never used for advertising, and never read by humans.</p>
